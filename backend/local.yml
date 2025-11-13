@@ -1,4 +1,18 @@
 logger:
   level: "DEBUG"
+
 runtime:
   js_entrypoint: "build/index.js"
+
+api:
+  http:
+    cors:
+      - allow_origin: "*"
+socket:
+  http:
+    cors:
+      - allow_origin: "*"
+
+session:
+  token_expiry_sec: 7200
+  refresh_token_expiry_sec: 2592000
